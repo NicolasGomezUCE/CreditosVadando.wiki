@@ -1,5 +1,5 @@
 ### proyecto test
 ------------------------
-| #integrantes | correo | rol |
+| Integrantes | Correo |Rol |
 |--|--|--|
-|Nicolas|correo|developer|
+|Nicolas Gomez|ngomezr2@ucentral.edu.co|Developer|
