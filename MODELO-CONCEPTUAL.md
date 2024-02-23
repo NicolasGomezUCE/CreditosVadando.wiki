@@ -1,2 +1,1 @@
-![WhatsApp Image 2024-02-22 at 6 28 59 PM](https://github.com/NicolasGomezUCE/RepoBase/assets/159496492/77fe4ba8-85da-4005-b2ff-77377f6ac34b)
-0
+![uml ing software 2024-1](https://github.com/NicolasGomezUCE/RepoBase/assets/159968787/20f50e2b-14a2-4183-8cfd-f0a542c1d71a)
