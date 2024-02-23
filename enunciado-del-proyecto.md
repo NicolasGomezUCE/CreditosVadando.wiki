@@ -21,3 +21,10 @@ Se puede realizar el pago total del crédito, para este caso han de recalcular l
 del pago. Se le enviará por correo un Paz y Salvo.
 Si se cancela se genera un cierre del producto registrando la fecha. El Cliente no puede visualizar
 los créditos finalizados.
+
+Con la información recolectada, se busca que el sistema se desarrolle de la siguiente forma:
+
+1. Cada tipo de crédito tiene una correspondiente taza de interés.
+1. Permitir al usuario tener varios créditos.
+2. Permitir al funcionario gestionar varios créditos.
+3. El crédito puede tener varios pagos.
