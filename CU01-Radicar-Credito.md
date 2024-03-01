@@ -1,6 +1,26 @@
+# CU01 Radicar Crédito
+
 |Campo|Información|
 |--------|--------------------|
-|Autor|...|
-|Autor|...|
-|Autor|...|
-|Autor|...|
+|Autor|@WilsonPeñaranda - 29/02/2024|
+|Nombre|Radicar crédito|
+|Descripción|El sistema va a registrar créditos de diferentes tipos para los clientes del banco, la solución proporcionará un formulario para ingresar la información del cliente , junto con el crédito que requiere.|
+|Datos entrada|No.Documento; nombre completo; apellido completo; dirección; número de celular; correo electrónico; salario mensual; tipo de crédito a solicitar; No.Cuotas. |
+|Datos salida|Mensaje (Aprobación o negación)|
+|Actor|Cliente|
+|Requerimiento base|N/A|
+|Precondiciones|El usuario solicita un crédito en el sistema|
+|Postcondiciones|Antes de enviar solicitud completa, se calcula el valor de las cuotas correspondientes al crédito para ser verificadas y enviadas a aprobación|
+|Mockup|N/A|
+
+# Flujo
+
+|Actor|Sistema|
+|----|----------------------------|
+|1.Solicita un crédito||
+||2. Sistema aprueba formulario.|
+||3. Sistema solicita calcular cuotas (CU02)|
+||4.El sistema muestra las cuotas del valor al cliente|
+
+
+
