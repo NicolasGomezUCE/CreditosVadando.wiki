@@ -1,7 +1,7 @@
 |Código|Nombre Corto|Prioridad|
 |---|----|---|
-|CU01|Radicar crédito|Alta|
-|CU02|Calcular tasa de interés para cada crédito|Alta|
+|[CU01](CU01-Radicar-Credito)|Radicar crédito|Alta|
+|[CU02](CU02-Calcular-Interes)|Calcular tasa de interés para cada crédito|Alta|
 |CU03|Calcular valor de cuota|...|
 |CU04|Aprobar crédito|Alta|
 |CU05|Registrar documento del crédito aprobado|Alta|
