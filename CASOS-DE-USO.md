@@ -1,7 +1,7 @@
 |Código|Nombre Corto|Prioridad|
 |---|----|---|
-|CU01|...|...|
-|CU02|...|...|
+|CU01|Crear crédito|...|
+|CU02|Ver información del crédito|...|
 |CU03|...|...|
 |CU04|...|...|
 |CU05|...|...|
