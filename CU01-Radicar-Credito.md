@@ -10,7 +10,7 @@
 |Actor|Cliente|
 |Requerimiento base|N/A|
 |Precondiciones|El usuario solicita un crédito en el sistema|
-|Postcondiciones|Antes de enviar solicitud completa, se calcula el valor de las cuotas correspondientes al crédito para ser verificadas y enviadas a aprobación|
+|Postcondiciones|Antes de enviar solicitud completa, se simula el valor de las cuotas correspondientes al crédito para ser verificadas y enviadas a aprobación|
 |Mockup|N/A|
 
 # Flujo
