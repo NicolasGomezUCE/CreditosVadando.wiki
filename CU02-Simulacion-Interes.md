@@ -24,4 +24,5 @@
 # Excepciones
 
 |Paso| Solucion |
+|--|--|
 | Datos erroneos provenientes del formulario | Generar un mensaje en un popup |
