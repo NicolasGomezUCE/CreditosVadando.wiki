@@ -8,8 +8,8 @@
 |Datos entrada|Monto, tipo de credito, numero de cuotas|
 |Datos salida|Valor cuota, tasa interes|
 |Actor|Funcionario|
-|Requerimiento base|CU01|
-|Precondiciones|Que haya un valor, un tipo de crédito y un numero de cuotas en la radicacion de credito |
+|Requerimiento base|RQ02|
+|Precondiciones|Que el cliente haya diligenciado el formulario de solicitud de credito (CU01), especificamente el valor del credito a solicitar y el numero de cuotas|
 |Postcondiciones|Se añade el valor de las cuotas a la radicación de crédito diligenciado por el usuario para continuar con el proceso|
 |Mockup|N/A|
 
