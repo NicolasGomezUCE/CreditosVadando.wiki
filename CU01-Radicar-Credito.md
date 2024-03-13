@@ -8,7 +8,7 @@
 |Datos entrada|No.Documento; nombre completo; apellido completo; dirección; número de celular; correo electrónico; salario mensual; tipo de crédito a solicitar; No.Cuotas. |
 |Datos salida|Mensaje (Aprobación o negación)|
 |Actor|Cliente|
-|Requerimiento base|N/A|
+|Requerimiento base|RQ01|
 |Precondiciones|El usuario solicita un crédito en el sistema|
 |Postcondiciones|Antes de enviar solicitud completa, se simula el valor de las cuotas correspondientes al crédito para ser verificadas y enviadas a aprobación|
 |Mockup|N/A|
