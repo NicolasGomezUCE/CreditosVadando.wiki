@@ -7,8 +7,22 @@
 |Datos entrada|No.Documento; nombre completo; apellido completo; dirección; número de celular; correo electrónico; salario mensual; tipo de crédito a solicitar; No.Cuotas. |
 |Datos salida|Aprobacion, mensaje|
 |Actor|Funcionario|
-|Requerimiento base|CU01|
-|Precondiciones||
-|Postcondiciones||
+|Requerimiento base|RQ03|
+|Precondiciones|que hayan solicitudes de credito , pendientes a aprobar (CU01)|
+|Postcondiciones|El funcionario que la aprobo queda registrado en el credito aprobado|
 |Mockup|N/A|
 
+# Flujo
+|Actor | Sistema|
+|-- | --|
+|1. El Funcionario pide lista de créditos pendientes de aprobación |  |
+|| 2. El sistema le muestra una lista de las solicitudes pendientes a aprobación , en orden del mas antiguo al mas reciente|
+|3. El usuario selecciona una solicitud| |
+|| 4. El sistema muestra la información de la solicitud diligenciada por el cliente|
+|5. el funcionario valida la información del crédito y solicita el valor de la primera cuota||
+||6. el sistema calcula el valor de una cuota (CU11)|
+|7. el funcionario compara el valor de la cuota con los otros créditos del cliente(si los tiene) y con sus ingresos, si todo esta en orden aprueba el credito|8. el sistema recibe la aprobacion y manda a generar el documento (CU04)|
+
+|Paso| Solucion |
+|--|--|
+| El sistema no tiene solicitudes pendientes de aprobación| Generar un mensaje en un popup |
