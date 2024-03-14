@@ -3,7 +3,7 @@
 |Campo|Información|
 |--|--|
 |Autor|@Nicolas Gomez 29/02/2024|
-|Nombre|Simular valor de las cuotass|
+|Nombre|Simular valor de las cuotas|
 |Descripción|El sistema va a simular el valor de las cuotas con interés basado en el tipo de crédito solicitado, con los datos proporcionados por el cliente en el formulario de radicación de crédito, así calculando el valor de cada cuota mensual en el numero de cuotas solicitados|
 |Datos entrada|Monto, tipo de credito, numero de cuotas|
 |Datos salida|Valor cuota, tasa interes|
