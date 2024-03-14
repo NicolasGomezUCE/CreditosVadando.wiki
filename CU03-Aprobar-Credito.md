@@ -17,7 +17,7 @@
 |-- | --|
 |1. El Funcionario pide lista de créditos pendientes de aprobación |  |
 || 2. El sistema le muestra una lista de las solicitudes pendientes a aprobación , en orden del mas antiguo al mas reciente|
-|3. El usuario selecciona una solicitud| |
+|3. El Funcionario  selecciona una solicitud| |
 || 4. El sistema muestra la información de la solicitud diligenciada por el cliente|
 |5. el funcionario valida la información del crédito y solicita el valor de la primera cuota||
 ||6. el sistema calcula el valor de una cuota (CU11)|
