@@ -21,7 +21,8 @@
 || 4. El sistema muestra la información de la solicitud diligenciada por el cliente|
 |5. el funcionario valida la información del crédito y solicita el valor de la primera cuota||
 ||6. el sistema calcula el valor de una cuota (CU11)|
-|7. el funcionario compara el valor de la cuota con los otros créditos del cliente(si los tiene) y con sus ingresos, si todo esta en orden aprueba el credito|8. el sistema recibe la aprobacion y manda a generar el documento (CU04)|
+|7. el funcionario compara el valor de la cuota con los otros créditos del cliente(si los tiene) y con sus ingresos, si todo esta en orden aprueba el credito||
+||8. el sistema recibe la aprobacion y manda a generar el documento (CU04)|
 
 |Paso| Solucion |
 |--|--|
