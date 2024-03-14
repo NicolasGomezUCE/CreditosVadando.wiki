@@ -2,9 +2,9 @@
 |---|----|---|
 |[CU01](CU01-Radicar-Credito)|Radicar crédito|Alta|
 |[CU02](CU02-Simulacion-Interes)|Simular valor de las cuotas |Alta|
-|[CU03](CU03-Aprobar-Credito) (wip)|Aprobar crédito|Alta|
+|[CU03](CU03-Aprobar-Credito)|Aprobar crédito|Alta|
 |[CU04](CU04-Registrar-Documento) (wip)|Registrar documento del crédito aprobado|Alta|
-|[CU05](CU05-Ver-Creditos) (wip)|Ver información de los créditos|Alta|
+|[CU05](CU05-Ver-Creditos)|Ver información de los créditos|Alta|
 |[CU06](CU06-Efectuar-Pago-Cuota) (wip)|Efectuar pago de la cuota|Alta|
 |[CU07](CU07-Calcular-Mora) (wip)|Calcular valor por mora|Media|
 |[CU08](CU08-Efectuar-Pago-Total) (wip)|Efectuar pago total de credito|Media|
