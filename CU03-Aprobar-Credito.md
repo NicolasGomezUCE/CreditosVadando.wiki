@@ -24,6 +24,8 @@
 |7. el funcionario compara el valor de la cuota con los otros créditos del cliente(si los tiene) y con sus ingresos, si todo esta en orden aprueba el credito||
 ||8. el sistema recibe la aprobacion y manda a generar el documento (CU04)|
 
+# Excepciones
+
 |Paso| Solucion |
 |--|--|
 | El sistema no tiene solicitudes pendientes de aprobación| Generar un mensaje en un popup |
