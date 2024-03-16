@@ -10,5 +10,5 @@
 |[CU08](CU08-Efectuar-Pago-Total) (wip)|Efectuar pago total de credito|Media|
 |[CU09](CU03-Redirigir-Pse)|Redirigir pago a pse|Alta|
 |[CU10](CU10-Generar-PazYSalvo) (wip)|Generar paz y salvo|Media|
-|[CU11](CU11-Calcular-Cuota) (wip)|Calcular valor cuota|Media|
+|[CU11](CU11-Calcular-Cuota)|Calcular valor cuota|Media|
 |[CU12](CU12-Ver-Credito) (wip)|Ver credito|Media|
