@@ -7,7 +7,7 @@
 |Descripción||
 |Datos salida||
 |Actor||
-|Requerimiento base||
+|Requerimiento base|RQ04|
 |Precondiciones||
 |Postcondiciones||
 |Mockup|N/A|
