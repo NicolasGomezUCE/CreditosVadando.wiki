@@ -9,6 +9,9 @@ Análisis
 - [Casos de Uso](casos-de-uso)
 - [Historias de usuario](historias-de-usuario)
 
-Diseño UML de la solución
+Diseño
 
 - [Diseño UML de la solución](diseño-UML-de-la-solución)
+- [Diagrama casos de uso](diagrama-casos-de-uso)
+- [Diagrama entidad relación](diagrama-entidad-relación)
+
