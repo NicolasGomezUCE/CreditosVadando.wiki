@@ -7,7 +7,6 @@ Análisis
 
 - [Requerimientos](requerimientos)
 - [Casos de Uso](casos-de-uso)
-- [Historias de usuario](historias-de-usuario)
 
 Diseño
 
