@@ -4,7 +4,7 @@
 |--|--|
 |Autor|@Wilson Peñaranda 18/03/2024|
 |Nombre|Registrar Documento del Crédito Aprobado|
-|Descripción| .|
+|Descripción|El funcionario del banco ingresa al sistema el registro de los documentos asociados al crédito aprobado|
 |Datos Entrada|Documentos relacionados con el crédito aprobado.|
 |Datos salida|Confirmación del registro de los documentos.|
 |Actor|Funcionario del banco.|
