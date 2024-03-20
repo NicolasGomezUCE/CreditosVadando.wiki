@@ -10,7 +10,7 @@ Análisis
 
 Diseño
 
-- [Diseño UML de la solución](diseño-UML-de-la-solución)
 - [Diagrama casos de uso](diagrama-casos-de-uso)
+- [Diagrama de clases](diagrama-clases)
 - [Diagrama entidad relación](diagrama-entidad-relación)
 
